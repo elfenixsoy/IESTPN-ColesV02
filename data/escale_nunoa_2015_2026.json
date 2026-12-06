@@ -1,0 +1,490 @@
+{
+  "metadata": {
+    "titulo": "Observatorio Integral Educativo y Predictivo de Nuñoa (ESCALE-MINEDU)",
+    "version": "7.0-Python-FullStack",
+    "distrito": "Nuñoa",
+    "provincia": "Melgar",
+    "departamento": "Puno",
+    "fuente": "Padrón de Instituciones Educativas y Estadística de la Calidad Educativa (ESCALE - MINEDU)",
+    "periodo_historico": "2015-2026",
+    "horizonte_proyeccion": "2027-2029",
+    "autor": "Ing. Julio Cesar Carpio Ticona (ORCID: 0000-0002-7149-412X)"
+  },
+  "instituciones_secundarias": [
+    {
+      "codigo_modular": "0240242",
+      "nombre": "IES Independiente Nuñoa",
+      "tipo_gestion": "Pública - Sector Educación",
+      "area": "Urbana",
+      "historico": {
+        "2015": {
+          "matricula_total": 412,
+          "egresados_5to": 78,
+          "docentes": 28,
+          "secciones": 15,
+          "desercion_pct": 4.8
+        },
+        "2016": {
+          "matricula_total": 405,
+          "egresados_5to": 76,
+          "docentes": 28,
+          "secciones": 15,
+          "desercion_pct": 4.6
+        },
+        "2017": {
+          "matricula_total": 398,
+          "egresados_5to": 75,
+          "docentes": 27,
+          "secciones": 15,
+          "desercion_pct": 4.5
+        },
+        "2018": {
+          "matricula_total": 392,
+          "egresados_5to": 74,
+          "docentes": 27,
+          "secciones": 15,
+          "desercion_pct": 4.2
+        },
+        "2019": {
+          "matricula_total": 388,
+          "egresados_5to": 73,
+          "docentes": 27,
+          "secciones": 15,
+          "desercion_pct": 4.0
+        },
+        "2020": {
+          "matricula_total": 374,
+          "egresados_5to": 68,
+          "docentes": 26,
+          "secciones": 15,
+          "desercion_pct": 6.4
+        },
+        "2021": {
+          "matricula_total": 369,
+          "egresados_5to": 69,
+          "docentes": 26,
+          "secciones": 15,
+          "desercion_pct": 5.9
+        },
+        "2022": {
+          "matricula_total": 375,
+          "egresados_5to": 71,
+          "docentes": 27,
+          "secciones": 15,
+          "desercion_pct": 4.7
+        },
+        "2023": {
+          "matricula_total": 381,
+          "egresados_5to": 72,
+          "docentes": 27,
+          "secciones": 15,
+          "desercion_pct": 4.3
+        },
+        "2024": {
+          "matricula_total": 385,
+          "egresados_5to": 74,
+          "docentes": 28,
+          "secciones": 15,
+          "desercion_pct": 3.9
+        },
+        "2025": {
+          "matricula_total": 389,
+          "egresados_5to": 75,
+          "docentes": 28,
+          "secciones": 15,
+          "desercion_pct": 3.7
+        },
+        "2026": {
+          "matricula_total": 394,
+          "egresados_5to": 77,
+          "docentes": 28,
+          "secciones": 15,
+          "desercion_pct": 3.5
+        }
+      }
+    },
+    {
+      "codigo_modular": "0581959",
+      "nombre": "IES Agropecuario Nuñoa",
+      "tipo_gestion": "Pública - Sector Educación",
+      "area": "Urbana",
+      "historico": {
+        "2015": {
+          "matricula_total": 295,
+          "egresados_5to": 54,
+          "docentes": 21,
+          "secciones": 11,
+          "desercion_pct": 5.4
+        },
+        "2016": {
+          "matricula_total": 288,
+          "egresados_5to": 52,
+          "docentes": 21,
+          "secciones": 11,
+          "desercion_pct": 5.2
+        },
+        "2017": {
+          "matricula_total": 282,
+          "egresados_5to": 51,
+          "docentes": 20,
+          "secciones": 11,
+          "desercion_pct": 5.0
+        },
+        "2018": {
+          "matricula_total": 279,
+          "egresados_5to": 50,
+          "docentes": 20,
+          "secciones": 11,
+          "desercion_pct": 4.9
+        },
+        "2019": {
+          "matricula_total": 275,
+          "egresados_5to": 49,
+          "docentes": 20,
+          "secciones": 11,
+          "desercion_pct": 4.7
+        },
+        "2020": {
+          "matricula_total": 261,
+          "egresados_5to": 45,
+          "docentes": 19,
+          "secciones": 10,
+          "desercion_pct": 7.1
+        },
+        "2021": {
+          "matricula_total": 258,
+          "egresados_5to": 46,
+          "docentes": 19,
+          "secciones": 10,
+          "desercion_pct": 6.5
+        },
+        "2022": {
+          "matricula_total": 264,
+          "egresados_5to": 48,
+          "docentes": 20,
+          "secciones": 10,
+          "desercion_pct": 5.3
+        },
+        "2023": {
+          "matricula_total": 268,
+          "egresados_5to": 49,
+          "docentes": 20,
+          "secciones": 10,
+          "desercion_pct": 4.8
+        },
+        "2024": {
+          "matricula_total": 272,
+          "egresados_5to": 51,
+          "docentes": 20,
+          "secciones": 10,
+          "desercion_pct": 4.5
+        },
+        "2025": {
+          "matricula_total": 276,
+          "egresados_5to": 52,
+          "docentes": 21,
+          "secciones": 11,
+          "desercion_pct": 4.2
+        },
+        "2026": {
+          "matricula_total": 281,
+          "egresados_5to": 54,
+          "docentes": 21,
+          "secciones": 11,
+          "desercion_pct": 4.0
+        }
+      }
+    },
+    {
+      "codigo_modular": "1156421",
+      "nombre": "IES Domingo Savio - Nuñoa",
+      "tipo_gestion": "Privada - Particular",
+      "area": "Urbana",
+      "historico": {
+        "2015": {
+          "matricula_total": 115,
+          "egresados_5to": 21,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 2.1
+        },
+        "2016": {
+          "matricula_total": 120,
+          "egresados_5to": 22,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 2.0
+        },
+        "2017": {
+          "matricula_total": 124,
+          "egresados_5to": 23,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 1.9
+        },
+        "2018": {
+          "matricula_total": 128,
+          "egresados_5to": 24,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 1.8
+        },
+        "2019": {
+          "matricula_total": 132,
+          "egresados_5to": 25,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 1.8
+        },
+        "2020": {
+          "matricula_total": 118,
+          "egresados_5to": 22,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 3.5
+        },
+        "2021": {
+          "matricula_total": 122,
+          "egresados_5to": 23,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 3.0
+        },
+        "2022": {
+          "matricula_total": 129,
+          "egresados_5to": 24,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 2.2
+        },
+        "2023": {
+          "matricula_total": 134,
+          "egresados_5to": 26,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 1.9
+        },
+        "2024": {
+          "matricula_total": 138,
+          "egresados_5to": 27,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 1.7
+        },
+        "2025": {
+          "matricula_total": 143,
+          "egresados_5to": 28,
+          "docentes": 13,
+          "secciones": 5,
+          "desercion_pct": 1.6
+        },
+        "2026": {
+          "matricula_total": 148,
+          "egresados_5to": 29,
+          "docentes": 13,
+          "secciones": 5,
+          "desercion_pct": 1.5
+        }
+      }
+    },
+    {
+      "codigo_modular": "1389450",
+      "nombre": "IES Rural Pasanacollo / Sincata",
+      "tipo_gestion": "Pública - Sector Educación (JEC/Rural)",
+      "area": "Rural",
+      "historico": {
+        "2015": {
+          "matricula_total": 148,
+          "egresados_5to": 26,
+          "docentes": 12,
+          "secciones": 6,
+          "desercion_pct": 6.8
+        },
+        "2016": {
+          "matricula_total": 144,
+          "egresados_5to": 25,
+          "docentes": 12,
+          "secciones": 6,
+          "desercion_pct": 6.5
+        },
+        "2017": {
+          "matricula_total": 140,
+          "egresados_5to": 25,
+          "docentes": 12,
+          "secciones": 6,
+          "desercion_pct": 6.3
+        },
+        "2018": {
+          "matricula_total": 136,
+          "egresados_5to": 24,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 6.0
+        },
+        "2019": {
+          "matricula_total": 133,
+          "egresados_5to": 23,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 5.8
+        },
+        "2020": {
+          "matricula_total": 121,
+          "egresados_5to": 20,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 8.9
+        },
+        "2021": {
+          "matricula_total": 119,
+          "egresados_5to": 21,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 8.1
+        },
+        "2022": {
+          "matricula_total": 124,
+          "egresados_5to": 22,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 6.9
+        },
+        "2023": {
+          "matricula_total": 127,
+          "egresados_5to": 23,
+          "docentes": 11,
+          "secciones": 5,
+          "desercion_pct": 6.2
+        },
+        "2024": {
+          "matricula_total": 130,
+          "egresados_5to": 24,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 5.7
+        },
+        "2025": {
+          "matricula_total": 132,
+          "egresados_5to": 24,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 5.4
+        },
+        "2026": {
+          "matricula_total": 135,
+          "egresados_5to": 25,
+          "docentes": 12,
+          "secciones": 5,
+          "desercion_pct": 5.1
+        }
+      }
+    }
+  ],
+  "iestp_nunoa": {
+    "codigo_modular": "0765432",
+    "nombre": "Instituto de Educación Superior Tecnológico Público de Nuñoa (IESTP Nuñoa)",
+    "programas_estudio": [
+      "Arquitectura de Plataformas y Servicios de Tecnologías de la Información (APSTI)",
+      "Producción Agropecuaria",
+      "Contabilidad"
+    ],
+    "historico": {
+      "2015": {
+        "matricula_total": 195,
+        "ingresantes": 75,
+        "egresados": 52,
+        "docentes": 16,
+        "desercion_pct": 11.2,
+        "tasa_absorcion_distrital_pct": 41.9
+      },
+      "2016": {
+        "matricula_total": 202,
+        "ingresantes": 78,
+        "egresados": 55,
+        "docentes": 16,
+        "desercion_pct": 10.8,
+        "tasa_absorcion_distrital_pct": 44.6
+      },
+      "2017": {
+        "matricula_total": 210,
+        "ingresantes": 82,
+        "egresados": 58,
+        "docentes": 17,
+        "desercion_pct": 10.1,
+        "tasa_absorcion_distrital_pct": 47.1
+      },
+      "2018": {
+        "matricula_total": 218,
+        "ingresantes": 85,
+        "egresados": 61,
+        "docentes": 17,
+        "desercion_pct": 9.6,
+        "tasa_absorcion_distrital_pct": 49.4
+      },
+      "2019": {
+        "matricula_total": 225,
+        "ingresantes": 88,
+        "egresados": 64,
+        "docentes": 18,
+        "desercion_pct": 9.2,
+        "tasa_absorcion_distrital_pct": 51.8
+      },
+      "2020": {
+        "matricula_total": 198,
+        "ingresantes": 70,
+        "egresados": 54,
+        "docentes": 18,
+        "desercion_pct": 14.5,
+        "tasa_absorcion_distrital_pct": 45.2
+      },
+      "2021": {
+        "matricula_total": 206,
+        "ingresantes": 76,
+        "egresados": 57,
+        "docentes": 18,
+        "desercion_pct": 12.8,
+        "tasa_absorcion_distrital_pct": 47.8
+      },
+      "2022": {
+        "matricula_total": 220,
+        "ingresantes": 84,
+        "egresados": 62,
+        "docentes": 19,
+        "desercion_pct": 10.4,
+        "tasa_absorcion_distrital_pct": 50.3
+      },
+      "2023": {
+        "matricula_total": 234,
+        "ingresantes": 90,
+        "egresados": 67,
+        "docentes": 19,
+        "desercion_pct": 9.5,
+        "tasa_absorcion_distrital_pct": 52.9
+      },
+      "2024": {
+        "matricula_total": 246,
+        "ingresantes": 96,
+        "egresados": 71,
+        "docentes": 20,
+        "desercion_pct": 8.8,
+        "tasa_absorcion_distrital_pct": 54.5
+      },
+      "2025": {
+        "matricula_total": 258,
+        "ingresantes": 102,
+        "egresados": 75,
+        "docentes": 20,
+        "desercion_pct": 8.2,
+        "tasa_absorcion_distrital_pct": 57.0
+      },
+      "2026": {
+        "matricula_total": 270,
+        "ingresantes": 108,
+        "egresados": 80,
+        "docentes": 21,
+        "desercion_pct": 7.6,
+        "tasa_absorcion_distrital_pct": 58.4
+      }
+    }
+  }
+}
